@@ -9,7 +9,7 @@ while pocet_mesicu >= mesic:
     dopredu = a + b
     a = b
     b = dopredu
-    print(f"Měsíc {mesic}: {dopredu} pár(ů) | {"🐇 " * dopredu} ")
+    print(f"Měsíc {mesic}: {dopredu} pár(ů) | {"* " * dopredu} ")
     mesic += 1
 
 print(f"Na císařském ostrově bude po {pocet_mesicu} měsících celekem {dopredu} párů králíků")
