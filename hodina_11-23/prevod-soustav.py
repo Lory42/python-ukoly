@@ -16,19 +16,19 @@ def cifra_na_znak(hodnota):
 
 
 def preved_soustavu(cislo, zaklad):
-    # 1. Ošetření neplatných vstupů
+
     if cislo < 0:
         return None
     
-    # Podporované IT základy jsou 2, 8, 10 a 16
+
     if zaklad != 2 and zaklad != 8 and zaklad != 10 and zaklad != 16:
         return None
     
-    # 2. Speciální případ pro nulu
+
     if cislo == 0:
         return "0"
     
-    # 3. Samotný převod pomocí dělení se zbytkem
+
     vysledek = ""
     while cislo > 0:
         zbytek = cislo % zaklad
@@ -41,11 +41,11 @@ def preved_soustavu(cislo, zaklad):
 
 # ČÁST 2: Hlavní tělo programu
 
-# Hlavička tabulky (tabulátor \t zarovná sloupce pod sebe)
+
 print("DEC|          BIN|           OCT|            HEX")
 print("----------------------------------------------------")
 
-# Interval 0 až 16 krásně ukáže přechody přes všechny řády (2, 8 i 16)
+
 i = 0
 while i <= 16:
     dec_hodnota = preved_soustavu(i, 10)
@@ -56,7 +56,7 @@ while i <= 16:
     print(dec_hodnota + "\t|\t" + bin_hodnota + "\t|\t" + oct_hodnota + "\t|\t" + hex_hodnota)
     i = i + 1
 
-# Prázdný řádek a kontrola chybových stavů na závěr
+
 print()
 print("Test neplatného čísla:", preved_soustavu(-5, 2))
 print("Test neplatného základu:", preved_soustavu(10, 5))
